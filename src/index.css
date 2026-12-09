@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Coiny&family=Titan+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nerko+One&family=Sriracha&display=swap');
+/* ----------------------- Tailwind Css ------------------------ */
+@import "tailwindcss";
+@theme {
+  --font-dancingScript: "Dancing Script", "Songti SC", "STSong", "PingFang SC", cursive, serif;
+  --font-coiny: "Coiny", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+  --font-sriracha: "Sriracha", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", cursive, sans-serif;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", sans-serif;
+}
